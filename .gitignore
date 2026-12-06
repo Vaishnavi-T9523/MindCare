@@ -18,3 +18,15 @@ npm-debug.log*
 Thumbs.db
 .vscode/
 .idea/
+
+# Build files
+dist/
+backend/dist/
+frontend/dist/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Allow example environment files
+!.env.example
